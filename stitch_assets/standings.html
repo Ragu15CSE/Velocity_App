@@ -1,0 +1,334 @@
+<!DOCTYPE html><html class="dark" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,300..900;1,300..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Poppins:wght@700&amp;family=Roboto:wght@500;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#0c141c;color:#dbe3ef;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary-fixed-variant": "#920418", "on-primary-fixed-variant": "#354e00", "tertiary-container": "#ffd7d4", "tertiary-fixed": "#ffdad7", "primary-fixed": "#baf54c", "surface": "#0c141c", "error-container": "#93000a", "surface-container": "#182029", "surface-tint": "#9fd830", "surface-dim": "#0c141c", "on-primary": "#233600", "surface-container-high": "#232b33", "primary": "#fcffec", "tertiary": "#fffcff", "on-tertiary-fixed": "#410005", "on-primary-fixed": "#131f00", "inverse-primary": "#486800", "on-tertiary-container": "#bb2a31", "inverse-on-surface": "#29313a", "surface-bright": "#323a43", "error": "#ffb4ab", "surface-container-low": "#141c24", "outline-variant": "#434936", "secondary-fixed-dim": "#44dfab", "surface-container-lowest": "#070f17", "on-secondary-fixed": "#002116", "primary-fixed-dim": "#9fd830", "on-primary-container": "#4c6d00", "on-surface": "#dbe3ef", "tertiary-fixed-dim": "#ffb3af", "on-error": "#690005", "primary-container": "#b8f34a", "surface-container-highest": "#2e363e", "on-secondary-fixed-variant": "#00513a", "on-background": "#dbe3ef", "on-surface-variant": "#c3c9b0", "inverse-surface": "#dbe3ef", "secondary-fixed": "#67fcc6", "on-tertiary": "#68000d", "on-secondary-container": "#004733", "secondary": "#44dfab", "outline": "#8d937c", "secondary-container": "#00bf8e", "background": "#0c141c", "on-error-container": "#ffdad6", "on-secondary": "#003827", "surface-variant": "#2e363e" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "margin": "1rem", "space-xl": "1.5rem", "gutter-desktop": "1.5rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-lg": "1rem", "gutter-tablet": "1rem", "margin-tablet": "1.5rem", "gutter": "0.75rem", "space-md": "0.75rem", "margin-desktop": "2.5rem" }, "fontFamily": { "headline-lg": ["Space Grotesk"], "body-md": ["Chivo"], "label-lg": ["Space Grotesk"], "body-lg": ["Chivo"], "headline-md": ["Space Grotesk"], "label-sm": ["Space Grotesk"], "score-display-mobile": ["Space Grotesk"], "body-sm": ["Chivo"], "label-md": ["Space Grotesk"], "headline-xl": ["Space Grotesk"], "score-display": ["Space Grotesk"], "headline-lg-mobile": ["Space Grotesk"], "headline-xl-mobile": ["Space Grotesk"] }, "fontSize": { "headline-lg": ["28px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-lg": ["13px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-md": ["20px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.08em", "fontWeight": "700" }], "score-display-mobile": ["30px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "label-md": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "600" }], "headline-xl": ["40px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "700" }], "score-display": ["36px", { "lineHeight": "38px", "letterSpacing": "-0.03em", "fontWeight": "700" }], "headline-lg-mobile": ["24px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-xl-mobile": ["32px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-4 left-4 right-4 z-50 mx-auto max-w-[390px] rounded-2xl bg-surface-container/80 backdrop-blur-md border border-white/10 shadow-[0_10px_25px_-5px_rgba(0,0,0,0.6),0_0_15px_rgba(184,243,74,0.05)]"><div class="flex items-center justify-between px-3 py-2 h-14"><div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-surface-container-lowest/80 border border-white/5"><div class="w-7 h-7 rounded-lg bg-primary-container flex items-center justify-center text-on-primary-container shadow-[0_0_8px_#b8f34a]"><span class="material-symbols-outlined text-[18px] font-bold">bolt</span></div><div class="flex items-center"><span class="font-headline-md text-headline-md tracking-wider text-primary text-[18px]">VOLTAGE</span><span class="inline-block w-2 h-2 ml-1 rounded-full bg-primary-container shadow-[0_0_8px_#b8f34a]"></span></div></div><div class="flex items-center gap-2"><button aria-label="Notifications" class="relative w-9 h-9 flex items-center justify-center rounded-xl bg-surface-container-high/60 text-on-surface hover:text-primary active:scale-95 transition-all"><span class="material-symbols-outlined text-[18px]">notifications</span><span class="absolute top-2 right-2 flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-secondary shadow-[0_0_6px_#44dfab]"></span></span></button><div class="flex items-center justify-center p-0.5 rounded-full bg-surface-container-highest"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBC-Lm6ss9y-_KdCGoVR8-iUlyij-qmHHXcK5x00PQa0lZWhZPVjdoHh8TqO84uFdXz-xvH2dW9FE3pSYELA5RQSSWwZbqcXqY26egrrLP_i2CQo1-l3rSINMLw9PHBrYP6Rl6AWMMg2uGFkVDWLgtY6NHvW3AR9Adb6_iHCJu9voYaHLBsJrJTun8v8uQ97QytWe2un7wxECVCL4Nq_9UpG92Nt5fLEfas9fO9UKs"></div></div></div></header><main class="flex-1 flex flex-col relative w-full pb-24 bg-surface pt-24"><div class="flex flex-col w-full px-margin pb-space-xl gap-space-lg">
+<!-- Top Controls: Tournament Selector & Stage Chips -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<!-- Tournament Select Pill -->
+<div class="flex items-center justify-between">
+<button class="flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-container-high text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[18px] text-primary-container" style="font-variation-settings: &quot;FILL&quot; 1;">emoji_events</span>
+<span class="font-headline-md text-headline-md tracking-tight">T20 World Cup 2026</span>
+<span class="material-symbols-outlined text-[18px] text-outline">expand_more</span>
+</button>
+<div class="flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-surface-container-low text-secondary">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Live Table</span>
+</div>
+</div>
+<!-- Stage Switcher Tabs -->
+<div class="bg-surface-container-lowest/90 border border-[#1e2a38]/60 p-1 rounded-xl flex items-center gap-1 overflow-x-auto no-scrollbar shadow-inner"><button class="shrink-0 px-3.5 py-1.5 rounded-lg bg-primary-container text-[#0c141c] font-semibold text-xs shadow-[0_0_12px_rgba(184,243,74,0.25)] flex items-center gap-1.5 transition-all"><span>Super 8 • Grp 1</span><span class="w-1.5 h-1.5 rounded-full bg-[#0c141c]"></span></button><button class="shrink-0 px-3.5 py-1.5 rounded-lg text-slate-400 hover:text-on-surface text-xs font-medium active:bg-surface-container-high transition-colors">Super 8 • Grp 2</button><button class="shrink-0 px-3.5 py-1.5 rounded-lg text-slate-400 hover:text-on-surface text-xs font-medium active:bg-surface-container-high transition-colors">Group Stage</button></div>
+</div>
+<!-- Qualification Legend Ribbon -->
+<div class="flex items-center justify-between px-space-md py-2 rounded-xl bg-surface-container-low text-on-surface-variant">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary-container shadow-[0_0_6px_#b8f34a]"></span>
+<span class="font-label-sm text-label-sm tracking-wide text-primary">Semis (Top 2)</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_6px_#44dfab]"></span>
+<span class="font-label-sm text-label-sm tracking-wide">Contention</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-error shadow-[0_0_6px_#ffb4ab]"></span>
+<span class="font-label-sm text-label-sm tracking-wide">Eliminated</span>
+</div>
+</div>
+<!-- Standings Cards Container -->
+<div class="flex flex-col gap-space-xs">
+<!-- Table Header Micro-Bar -->
+<div class="grid grid-cols-12 px-space-md py-1 text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<div class="col-span-5 flex items-center gap-2">
+<span>#</span>
+<span>Team</span>
+</div>
+<div class="col-span-1 text-center">P</div>
+<div class="col-span-1 text-center">W</div>
+<div class="col-span-1 text-center">L</div>
+<div class="col-span-2 text-right">NRR</div>
+<div class="col-span-2 text-right font-headline-md text-primary">PTS</div>
+</div>
+<!-- Row 1: India (Qualified) -->
+<div class="flex flex-col rounded-xl bg-surface-container overflow-hidden shadow-md">
+<div class="grid grid-cols-12 items-center px-space-md py-3 bg-gradient-to-r from-primary-container/10 via-surface-container to-surface-container">
+<!-- Team Identity -->
+<div class="col-span-5 flex items-center gap-2 min-w-0">
+<div class="w-1.5 h-6 rounded-full bg-primary-container shadow-[0_0_8px_#b8f34a]"></div>
+<span class="font-headline-md text-headline-md text-primary">1</span>
+<img class="w-6 h-6 rounded-full object-cover shrink-0" data-alt="National flag emblem of India embroidered high quality sports badge vector style dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPc0YhLrSeq0NLsg6SiIieKbc4c1PpIhvLlD6s1Z1qmKln2yL29_QgSrdvLIHfh6I2VFrm2yVun9GCeBUsowyRrMUN4FcHMnOVKtqqMkSw8tLz7pp55HRYABz2Iw0KRVUl6QUxz836UIBQlIBel2umWrs0bQ6zgyqHd1hMDqgMrXnVKyEhFWonD44syes74IQt-6mGfRZTvnUwbzImfAWkcjR1IsNj3L2ClQAjmu8">
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="font-headline-md text-headline-md text-primary tracking-tight truncate">IND</span>
+<span class="px-1 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase font-bold">Q</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">India</span>
+</div>
+</div>
+<!-- Numbers -->
+<div class="col-span-1 text-center font-label-md text-label-md text-on-surface">3</div>
+<div class="col-span-1 text-center font-label-md text-label-md text-primary font-bold">3</div>
+<div class="col-span-1 text-center font-label-md text-label-md text-on-surface-variant">0</div>
+<div class="col-span-2 text-right font-label-md text-label-md text-primary-container font-bold">+1.875</div>
+<div class="col-span-2 text-right font-headline-md text-headline-md text-primary-container font-bold">6</div>
+</div>
+<!-- Form pills sub-row -->
+<div class="flex items-center justify-between px-space-md py-2 bg-surface-container-high/40">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Form (Recent 5)</span>
+<div class="flex items-center gap-1">
+<span class="w-5 h-5 rounded flex items-center justify-center bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold shadow-[0_0_4px_#b8f34a]">W</span>
+<span class="w-5 h-5 rounded flex items-center justify-center bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold">W</span>
+<span class="w-5 h-5 rounded flex items-center justify-center bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold">W</span>
+<span class="w-5 h-5 rounded flex items-center justify-center bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold">W</span>
+<span class="w-5 h-5 rounded flex items-center justify-center bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold">W</span>
+</div>
+</div>
+</div>
+<!-- Row 2: Australia (Qualified) -->
+<div class="flex flex-col rounded-xl bg-surface-container overflow-hidden shadow-md">
+<div class="grid grid-cols-12 items-center px-space-md py-3 bg-gradient-to-r from-primary-container/10 via-surface-container to-surface-container">
+<!-- Team Identity -->
+<div class="col-span-5 flex items-center gap-2 min-w-0">
+<div class="w-1.5 h-6 rounded-full bg-primary-container shadow-[0_0_8px_#b8f34a]"></div>
+<span class="font-headline-md text-headline-md text-primary">2</span>
+<img class="w-6 h-6 rounded-full object-cover shrink-0" data-alt="Australian flag circular sports crest emblem on clean dark backdrop with stadium glow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJvfYnzrha7QW7M8RsEQ9iERIhma21_6PHpj3rferjJGyYTNqnCsYc7yzE4HPHl64mYvQF_2di-9f4kPmlB-yWSzpczsefMtWtdukGD6Cm0D8qwjZaZ9oWyvTCl5XjYJgfk_fGdDbHLNaI-A4Udo-2a5Nps58sHutq7gOf_o__LIYiTr1t_b_Ye0u9p9DSHj_Vqni2sa9KezqFk26SmYbDJmEMw9EBp_n1MaEl1rM">
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="font-headline-md text-headline-md text-primary tracking-tight truncate">AUS</span>
+<span class="px-1 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase font-bold">Q</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Australia</span>
+</div>
+</div>
+<!-- Numbers -->
+<div class="col-span-1 text-center font-label-md text-label-md text-on-surface">3</div>
+<div class="col-span-1 text-center font-label-md text-label-md text-primary font-bold">2</div>
+<div class="col-span-1 text-center font-label-md text-label-md text-on-surface-variant">1</div>
+<div class="col-span-2 text-right font-label-md text-label-md text-secondary font-bold">+0.650</div>
+<div class="col-span-2 text-right font-headline-md text-headline-md text-primary font-bold">4</div>
+</div>
+<!-- Form pills sub-row -->
+<div class="flex items-center justify-between px-space-md py-2 bg-surface-container-high/40">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Form (Recent 5)</span>
+<div class="flex items-center gap-1">
+<span class="w-5 h-5 rounded flex items-center justify-center bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold">W</span>
+<span class="w-5 h-5 rounded flex items-center justify-center bg-error-container text-error font-label-sm text-label-sm font-bold">L</span>
+<span class="w-5 h-5 rounded flex items-center justify-center bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold">W</span>
+<span class="w-5 h-5 rounded flex items-center justify-center bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold">W</span>
+<span class="w-5 h-5 rounded flex items-center justify-center bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold">W</span>
+</div>
+</div>
+</div>
+<!-- Row 3: South Africa -->
+<div class="flex flex-col rounded-xl bg-surface-container overflow-hidden shadow-sm">
+<div class="grid grid-cols-12 items-center px-space-md py-3">
+<!-- Team Identity -->
+<div class="col-span-5 flex items-center gap-2 min-w-0">
+<div class="w-1.5 h-6 rounded-full bg-secondary"></div>
+<span class="font-headline-md text-headline-md text-on-surface">3</span>
+<img class="w-6 h-6 rounded-full object-cover shrink-0" data-alt="South African sports circular badge icon with protea and national colors dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_9w1BrkBg1-TCva4qol6n1W38bBt6UOXhepkKRJ-Bv80I4T4BLoT0PQvqqImzJupOxzUXj4SO6wQcvaV1StOEjvCmvaUa2Lu5ZHdYvViZgG0DFlxFm3lv-vpQb1y9BS7muxwzv4eanl2sIUk3EWeRORpiXHnsiov0eszTi6okB17ZTaLA_NBS0GDJnZcA9NJ3H1aIXXLPANb_Cbb52DXsH9mvKPccvXKN5TkLMAI">
+<div class="flex flex-col min-w-0">
+<span class="font-headline-md text-headline-md text-on-surface tracking-tight truncate">SA</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">South Africa</span>
+</div>
+</div>
+<!-- Numbers -->
+<div class="col-span-1 text-center font-label-md text-label-md text-on-surface">3</div>
+<div class="col-span-1 text-center font-label-md text-label-md text-on-surface font-semibold">1</div>
+<div class="col-span-1 text-center font-label-md text-label-md text-on-surface-variant">2</div>
+<div class="col-span-2 text-right font-label-md text-label-md text-error font-semibold">-0.210</div>
+<div class="col-span-2 text-right font-headline-md text-headline-md text-on-surface font-bold">2</div>
+</div>
+<!-- Form pills sub-row -->
+<div class="flex items-center justify-between px-space-md py-2 bg-surface-container-high/40">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Form (Recent 5)</span>
+<div class="flex items-center gap-1">
+<span class="w-5 h-5 rounded flex items-center justify-center bg-error-container text-error font-label-sm text-label-sm font-bold">L</span>
+<span class="w-5 h-5 rounded flex items-center justify-center bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold">W</span>
+<span class="w-5 h-5 rounded flex items-center justify-center bg-error-container text-error font-label-sm text-label-sm font-bold">L</span>
+<span class="w-5 h-5 rounded flex items-center justify-center bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold">W</span>
+<span class="w-5 h-5 rounded flex items-center justify-center bg-error-container text-error font-label-sm text-label-sm font-bold">L</span>
+</div>
+</div>
+</div>
+<!-- Row 4: Afghanistan (Eliminated) -->
+<div class="flex flex-col rounded-xl bg-surface-container-low overflow-hidden opacity-90">
+<div class="grid grid-cols-12 items-center px-space-md py-3">
+<!-- Team Identity -->
+<div class="col-span-5 flex items-center gap-2 min-w-0">
+<div class="w-1.5 h-6 rounded-full bg-error"></div>
+<span class="font-headline-md text-headline-md text-on-surface-variant">4</span>
+<img class="w-6 h-6 rounded-full object-cover shrink-0" data-alt="Afghanistan national cricket emblem circular icon on black matte background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJeBo_pPml-tLtYf5S44fzQ1dgBYi4SlbsU60YeWKDlWUfl5qwpRPaDekM7xRNdbUrWEGPHrGPU4z2CnJxRTPq7bV3NpFefvSFG91fMfMTX1xq_XbsssQ5_p7qYhUuh4vDi2Xh1xTGAeHQB1-UceQvz2-jO0yon48_KW_DvLvh1wXK8idYzMDir6ZdYJ7KUkxHd1U-fBwXCTwA6d9UzxL7hWRlrH6WFQn8eAnqK4U">
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="font-headline-md text-headline-md text-on-surface-variant tracking-tight truncate">AFG</span>
+<span class="px-1 rounded bg-error-container text-error font-label-sm text-label-sm uppercase font-bold">E</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Afghanistan</span>
+</div>
+</div>
+<!-- Numbers -->
+<div class="col-span-1 text-center font-label-md text-label-md text-on-surface-variant">3</div>
+<div class="col-span-1 text-center font-label-md text-label-md text-on-surface-variant font-semibold">0</div>
+<div class="col-span-1 text-center font-label-md text-label-md text-error">3</div>
+<div class="col-span-2 text-right font-label-md text-label-md text-error font-semibold">-1.240</div>
+<div class="col-span-2 text-right font-headline-md text-headline-md text-on-surface-variant font-bold">0</div>
+</div>
+<!-- Form pills sub-row -->
+<div class="flex items-center justify-between px-space-md py-2 bg-surface-container-lowest/50">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Form (Recent 5)</span>
+<div class="flex items-center gap-1">
+<span class="w-5 h-5 rounded flex items-center justify-center bg-error-container text-error font-label-sm text-label-sm font-bold">L</span>
+<span class="w-5 h-5 rounded flex items-center justify-center bg-error-container text-error font-label-sm text-label-sm font-bold">L</span>
+<span class="w-5 h-5 rounded flex items-center justify-center bg-error-container text-error font-label-sm text-label-sm font-bold">L</span>
+<span class="w-5 h-5 rounded flex items-center justify-center bg-error-container text-error font-label-sm text-label-sm font-bold">L</span>
+<span class="w-5 h-5 rounded flex items-center justify-center bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold">W</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive NRR Calculator & Qualification Scenario Widget -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container shadow-md gap-space-md relative overflow-hidden">
+<!-- Subtle luminous background glow -->
+<div class="absolute -right-12 -top-12 w-36 h-36 rounded-full bg-secondary/10 blur-2xl pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-secondary">tune</span>
+<span class="font-headline-md text-headline-md text-primary">Qualification Scenarios</span>
+</div>
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container-high text-secondary font-label-sm text-label-sm font-bold">
+        SIMULATOR
+      </span>
+</div>
+<!-- Target Team Selector -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="font-body-md text-body-md text-on-surface-variant">Scenario target:</span>
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container-high text-primary font-label-md text-label-md">
+<span>South Africa</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary tracking-wide uppercase font-bold">Mathematical Hope</span>
+</div>
+<!-- Scenario Cards Accordion / Slider Display -->
+<div class="flex flex-col gap-space-xs">
+<!-- Option A -->
+<div class="p-space-sm rounded-lg bg-surface-container-high flex flex-col gap-1 transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary-container flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">sports_cricket</span>
+            If Batting First (Target 180):
+          </span>
+<span class="font-label-sm text-label-sm text-primary font-bold">Must win by ≥ 44 runs</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Restricts AUS NRR to below +0.120 and lifts SA NRR to +0.155, securing 2nd place.
+        </p>
+</div>
+<!-- Option B -->
+<div class="p-space-sm rounded-lg bg-surface-container-high flex flex-col gap-1 transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">sports_baseball</span>
+            If Bowling First (Chasing 160):
+          </span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Must chase in ≤ 14.2 ov</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Requires minimum run rate of 11.16 rpo to flip the Net Run Rate deficit.
+        </p>
+</div>
+</div>
+<!-- Live Interactive Toggle for What-If Runs -->
+<div class="flex flex-col gap-2 pt-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Simulated Win Margin</span>
+<span class="font-headline-md text-headline-md text-primary-container" id="margin-val">+45 Runs</span>
+</div>
+<input class="w-full h-1.5 bg-surface-container-lowest rounded-lg appearance-none cursor-pointer accent-primary-container" id="margin-slider" max="80" min="10" oninput="document.getElementById('margin-val').innerText = '+' + this.value + ' Runs'; document.getElementById('projected-nrr').innerText = '+' + ((this.value * 0.008) - 0.200).toFixed(3);" type="range" value="45">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>+10 Runs</span>
+<span class="text-primary">Projected NRR: <strong class="text-primary-container font-headline-md" id="projected-nrr">+0.160</strong></span>
+<span>+80 Runs</span>
+</div>
+</div>
+</div>
+<!-- Tournament Quick Stats Bento -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between px-space-xs">
+<span class="font-headline-md text-headline-md text-primary">Tournament Pulse</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">ICC Super 8 Stage</span>
+</div>
+<div class="grid grid-cols-3 gap-space-xs">
+<!-- Total Matches -->
+<div class="flex flex-col p-space-sm rounded-xl bg-surface-container gap-1 shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Matches</span>
+<span class="material-symbols-outlined text-[16px] text-primary-container">stadium</span>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="font-score-display-mobile text-score-display-mobile text-primary">48</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/52</span>
+</div>
+<!-- Progress mini bar -->
+<div class="w-full bg-surface-container-lowest h-1 rounded-full overflow-hidden mt-1">
+<div class="bg-primary-container h-full rounded-full" style="width: 92%;"></div>
+</div>
+</div>
+<!-- Highest Total -->
+<div class="flex flex-col p-space-sm rounded-xl bg-surface-container gap-1 shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Peak Score</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">local_fire_department</span>
+</div>
+<div class="flex flex-col">
+<span class="font-score-display-mobile text-score-display-mobile text-primary">242<span class="text-headline-md text-secondary">/3</span></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">IND vs AFG</span>
+</div>
+</div>
+<!-- Most Sixes -->
+<div class="flex flex-col p-space-sm rounded-xl bg-surface-container gap-1 shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Sixes Hit</span>
+<span class="material-symbols-outlined text-[16px] text-primary-container">rocket_launch</span>
+</div>
+<div class="flex flex-col">
+<span class="font-score-display-mobile text-score-display-mobile text-primary-container">482</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">10.04 / ov</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Tie-breaker Regulations Micro-Card -->
+<div class="p-space-sm rounded-xl bg-surface-container-low flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-primary-container shrink-0 mt-0.5">info</span>
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md text-primary font-bold">Tie-Break Order</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        1. Points Total &nbsp;•&nbsp; 2. Greater number of Wins &nbsp;•&nbsp; 3. Net Run Rate (NRR) &nbsp;•&nbsp; 4. Head-to-Head Result.
+      </p>
+</div>
+</div>
+</div></main><nav class="fixed bottom-3 left-4 right-4 max-w-[390px] mx-auto z-50 rounded-full bg-[#141c24]/90 backdrop-blur-md border border-white/10 px-3 py-2 flex items-center justify-between shadow-2xl"><a aria-label="Live Matches" class="w-10 h-10 rounded-full flex items-center justify-center text-slate-400 hover:text-white active:scale-90 active:opacity-80 active:bg-surface-container-high transition-all duration-[250ms] ease-in-out cursor-pointer" data-path="live-matches" href="#"><svg class="w-5 h-5 transition-transform duration-[250ms] group-active:scale-95" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"></path><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"></path><circle cx="12" cy="12" r="2"></circle><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"></path><path d="M19.1 4.9C23 8.8 23 15.2 19.1 19.1"></path></svg></a><a aria-label="Match Center" class="w-10 h-10 rounded-full flex items-center justify-center text-slate-400 hover:text-white active:scale-90 active:opacity-80 active:bg-surface-container-high transition-all duration-[250ms] ease-in-out cursor-pointer" data-path="match-center" href="#"><svg class="w-5 h-5 transition-transform duration-[250ms] group-active:scale-95" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg></a><a aria-current="page" class="bg-[#b8f34a] text-[#070f17] font-semibold text-xs px-3.5 py-1.5 rounded-full flex items-center gap-1.5 shadow-[0_0_12px_rgba(184,243,74,0.3)] active:scale-90 active:opacity-80 transition-all duration-[250ms] ease-in-out cursor-pointer select-none" data-path="standings" href="#"><svg class="w-4 h-4 transition-transform duration-[250ms]" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M18 20V10"></path><path d="M12 20V4"></path><path d="M6 20v-6"></path></svg><span class="leading-none uppercase tracking-wide">Standings</span></a><a aria-label="Fixtures" class="w-10 h-10 rounded-full flex items-center justify-center text-slate-400 hover:text-white active:scale-90 active:opacity-80 active:bg-surface-container-high transition-all duration-[250ms] ease-in-out cursor-pointer" data-path="fixtures" href="#"><svg class="w-5 h-5 transition-transform duration-[250ms] group-active:scale-95" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><rect height="18" rx="2" ry="2" width="18" x="3" y="4"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg></a><a aria-label="Player Stats" class="w-10 h-10 rounded-full flex items-center justify-center text-slate-400 hover:text-white active:scale-90 active:opacity-80 active:bg-surface-container-high transition-all duration-[250ms] ease-in-out cursor-pointer" data-path="stats" href="#"><svg class="w-5 h-5 transition-transform duration-[250ms] group-active:scale-95" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M3 3v18h18"></path><path d="M18 9l-5 5-4-4-3 3"></path></svg></a></nav>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body></html>
